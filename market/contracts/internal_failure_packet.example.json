@@ -1,0 +1,23 @@
+{
+  "internal_failure_packet_id": "internal-failure-001",
+  "created_at": "2026-03-30T00:00:00Z",
+  "failed_thesis_ids": [
+    "alpha-thesis-crypto-trend-continuation-002"
+  ],
+  "failed_candidate_families": [
+    "high_turnover_breakout_alts"
+  ],
+  "qualification_rejection_motifs": [
+    "cost realism failure in fragmented venues",
+    "regime fragility in low-liquidity weekends"
+  ],
+  "paper_live_divergence_notes": [
+    "shadow fills remained systematically better than paper fills in fast squeezes"
+  ],
+  "recent_degraded_assets": [
+    "alpha-asset-crypto-momentum-001"
+  ],
+  "repeated_overfit_patterns": [
+    "short lookback breakout signals overfit to liquidation spikes"
+  ]
+}

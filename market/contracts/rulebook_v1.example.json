@@ -1,0 +1,59 @@
+{
+  "rulebook_id": "rulebook-v1-crypto",
+  "version": "1.1",
+  "active_markets": [
+    "crypto"
+  ],
+  "allowed_data_domains": [
+    "market_ecology",
+    "market_structure",
+    "derivatives_structure",
+    "macro_event_context",
+    "internal_failure_history"
+  ],
+  "allowed_thesis_classes": [
+    "liquidity_friction",
+    "funding_basis_distortion",
+    "liquidation_squeeze_structure",
+    "regime_gated_alpha",
+    "cross_exchange_fragmentation",
+    "cross_asset_transmission",
+    "execution_sensitive_alpha"
+  ],
+  "allowed_primitive_families": [
+    "price_transforms",
+    "volume_transforms",
+    "volatility_transforms",
+    "derivatives_structure",
+    "venue_fragmentation",
+    "ecology_state_features",
+    "macro_regime_indicators"
+  ],
+  "qualification_requirements": {
+    "require_structural_explanation": true,
+    "require_bounded_search_space": true,
+    "require_cost_assumptions": true,
+    "require_falsification_path": true,
+    "require_standardized_evidence_bundle": true
+  },
+  "human_approval_points": [
+    "rulebook_changes",
+    "high_impact_system_upgrades",
+    "promotion_into_outer_loop_asset_states",
+    "emergency_override"
+  ],
+  "cloud_compute_permissions": {
+    "allow_training": true,
+    "allow_large_scale_search": true,
+    "allow_backtesting": true,
+    "allow_evidence_generation": true,
+    "allow_thesis_redefinition": false,
+    "allow_governance_change": false,
+    "allow_asset_promotion": false
+  },
+  "change_policy": {
+    "patch": "local improvement inside current rulebook boundaries",
+    "pilot": "bounded trial for new runtime, method, or primitive family",
+    "upgrade": "structural change that justifies rulebook revision"
+  }
+}

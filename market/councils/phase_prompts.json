@@ -1,0 +1,106 @@
+{
+  "thesis_formation_council": {
+    "plan-ceo-review": {
+      "purpose": "Establish a bounded thesis using the active council framing, explicit structural evidence, and a clear reason to spend research budget.",
+      "speaking_order": [
+        "retail_profiler_agent",
+        "adversarial_simulator_agent",
+        "tactical_cso_agent",
+        "portfolio_pm_agent",
+        "council_moderator_scribe_agent"
+      ],
+      "required_output": [
+        "alpha_thesis",
+        "thesis_portfolio"
+      ],
+      "exit_rule": "If the round cannot name a structural mechanism, a bounded edge hypothesis, and a reason this deserves research budget, stop."
+    },
+    "plan-eng-review": {
+      "purpose": "Translate the thesis into a bounded state-aware search program with explicit execution realism and falsification pressure.",
+      "speaking_order": [
+        "tactical_cso_agent",
+        "alpha_origination_agent",
+        "market_microstructure_agent",
+        "execution_engineer_agent",
+        "technology_evaluator_agent",
+        "statistical_prosecutor_agent",
+        "council_moderator_scribe_agent"
+      ],
+      "required_output": [
+        "origination_campaign",
+        "candidate_model_hypothesis",
+        "research_priority_packet"
+      ],
+      "exit_rule": "If state taxonomy, search space, execution assumptions, or kill criteria remain unbounded, stop."
+    },
+    "review": {
+      "purpose": "Attack the thesis and campaign from empirical, risk, portfolio, payout, and adversarial angles before meaningful compute is spent.",
+      "speaking_order": [
+        "statistical_prosecutor_agent",
+        "skeptic_agent",
+        "risk_firewall_agent",
+        "portfolio_pm_agent",
+        "odds_trader_agent",
+        "red_team_analyst_agent",
+        "council_moderator_scribe_agent"
+      ],
+      "required_output": [
+        "skeptic_constraint_packet"
+      ],
+      "exit_rule": "If falsification path, no-trade zones, or hard rejection triggers are unclear, do not promote to campaign."
+    }
+  },
+  "technology_evaluator": {
+    "review": {
+      "purpose": "Classify whether an external method changes alpha production or verification in a meaningful way.",
+      "speaking_order": [
+        "algorithm_evaluator_agent",
+        "open_source_evaluator_agent",
+        "system_impact_assessor_agent"
+      ],
+      "required_output": [
+        "technology_review_packet"
+      ],
+      "exit_rule": "If production relevance is weak, default to ignore or watch."
+    },
+    "retro": {
+      "purpose": "Convert the reviewed external method into a concrete system action recommendation.",
+      "speaking_order": [
+        "system_impact_assessor_agent",
+        "algorithm_evaluator_agent",
+        "open_source_evaluator_agent"
+      ],
+      "required_output": [
+        "system_change_recommendation"
+      ],
+      "exit_rule": "If expected production gain is unclear, do not recommend upgrade."
+    }
+  },
+  "weekly_agent_council": {
+    "review": {
+      "purpose": "Review thesis quality, qualification pain points, drift, and book gaps from the last cycle.",
+      "speaking_order": [
+        "market_microstructure_agent",
+        "macro_regime_agent",
+        "portfolio_pm_agent",
+        "skeptic_agent"
+      ],
+      "required_output": [
+        "weekly_agent_council_packet"
+      ],
+      "exit_rule": "If no actionable bottleneck is identified, do not escalate into upgrade talk."
+    },
+    "retro": {
+      "purpose": "Translate weekly findings into patch, pilot, or upgrade decisions.",
+      "speaking_order": [
+        "algorithm_evaluator_agent",
+        "open_source_evaluator_agent",
+        "system_impact_assessor_agent"
+      ],
+      "required_output": [
+        "system_change_recommendation"
+      ],
+      "exit_rule": "Prefer patch over upgrade unless the ceiling change is material."
+    }
+  }
+}

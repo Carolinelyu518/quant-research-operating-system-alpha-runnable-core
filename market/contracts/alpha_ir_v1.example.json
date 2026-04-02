@@ -1,0 +1,96 @@
+{
+  "alpha_id": "alpha-crypto-liquidity-vacuum-001",
+  "thesis_id": "thesis-liquidity-vacuum-reversal",
+  "campaign_id": "campaign-liquidity-vacuum-q2",
+  "version": 1,
+  "status": "candidate_refined",
+  "context": {
+    "market": "crypto",
+    "market_scope": [
+      "BTC-PERP",
+      "ETH-PERP"
+    ],
+    "thesis_class": "liquidity_friction",
+    "structural_explanation": "Short-lived liquidity vacuums around forced flows may create mean-reverting alpha after impact exhaustion.",
+    "why_now": "Recent derivatives crowding and fragmented venue depth make impact-recovery behavior more likely to matter.",
+    "target_regime": [
+      "high_volatility",
+      "liquidation_rich"
+    ]
+  },
+  "search_definition": {
+    "primitive_families": [
+      "price_transforms",
+      "volume_transforms",
+      "derivatives_structure",
+      "venue_fragmentation"
+    ],
+    "label_family": "short_horizon_reversal",
+    "horizon_family": "intra_day_to_multi_day",
+    "candidate_family": "liquidity_vacuum_reversal_family",
+    "portfolio_template": "regime_gated_long_short",
+    "bounded_search_space": {
+      "assets": [
+        "BTC-PERP",
+        "ETH-PERP"
+      ],
+      "venues": [
+        "binance",
+        "bybit"
+      ],
+      "holding_windows": [
+        "30m",
+        "2h",
+        "1d"
+      ]
+    }
+  },
+  "constraints": {
+    "turnover_expectation": "high_but_bounded",
+    "cost_assumptions": {
+      "fees_bps": 6,
+      "slippage_model": "depth_aware"
+    },
+    "liquidity_assumptions": {
+      "min_depth_usd": 500000,
+      "avoid_thin_hours": true
+    },
+    "tradability_story": "Impact-recovery edge is only valid in deep venues and under forced-flow conditions.",
+    "skeptic_constraints": [
+      "reject if alpha disappears after realistic slippage",
+      "reject if signal only appears in one venue snapshot style"
+    ],
+    "rejection_triggers": [
+      "turnover_exceeds_depth_budget",
+      "oos_signal_sign_flips",
+      "paper_live_divergence_is_structural"
+    ]
+  },
+  "modeling": {
+    "feature_set": [
+      "depth_gap",
+      "funding_zscore",
+      "oi_acceleration",
+      "venue_spread"
+    ],
+    "label_spec": "forward_2h_excess_return_after_impact",
+    "model_family": "tree_boosting",
+    "model_config": {
+      "max_depth": 4,
+      "n_estimators": 300
+    },
+    "portfolio_logic": "rank_and_gate_by_regime"
+  },
+  "evidence": {
+    "evidence_links": [],
+    "qualification_summary": null,
+    "paper_live_notes": [],
+    "falsification_results": []
+  },
+  "promotion": {
+    "qualification_verdict": null,
+    "asset_state": "not_assetized",
+    "capital_state": "no_capital_assigned",
+    "promotion_notes": []
+  }
+}

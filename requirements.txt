@@ -1,0 +1,4 @@
+# The public alpha release currently uses the Python standard library only,
+# including the bundled OpenAI Responses integration.
+# This file is still shipped so quickstart/setup stays conventional and future
+# external backend dependencies have a clear place to land.

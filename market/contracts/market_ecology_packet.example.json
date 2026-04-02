@@ -1,0 +1,45 @@
+{
+  "market_ecology_packet_id": "market-ecology-001",
+  "created_at": "2026-03-31T00:00:00Z",
+  "market": "crypto",
+  "crowding_zones": [
+    {
+      "zone_id": "crowding-btc-breakout-001",
+      "symbol": "BTC-PERP",
+      "pattern": "short_horizon_breakout_chasing",
+      "intensity": "high",
+      "notes": "Repeated momentum-style entries cluster near local highs after rapid OI expansion."
+    }
+  ],
+  "harvest_zones": [
+    {
+      "zone_id": "harvest-btc-stop-sweep-001",
+      "symbol": "BTC-PERP",
+      "pattern": "stop_sweep_then_revert",
+      "intensity": "high",
+      "notes": "Price repeatedly wicks through obvious stop clusters then mean-reverts after depth refills."
+    }
+  ],
+  "liquidation_risk_clusters": [
+    {
+      "symbol": "ETH-PERP",
+      "risk_level": "elevated",
+      "notes": "Long-heavy positioning plus thin overnight depth increases forced-flow vulnerability."
+    }
+  ],
+  "venue_predation_signals": [
+    "alt pairs show uneven depth withdrawal before large directional pushes",
+    "one venue often leads with sharp stop-sweeps while others follow"
+  ],
+  "safe_execution_zones": [
+    {
+      "symbol": "BTC-PERP",
+      "window": "post-sweep_recovery_30m_to_2h",
+      "notes": "Execution conditions are cleaner after forced-flow exhaustion than during the sweep itself."
+    }
+  ],
+  "ecology_shift_notes": [
+    "crowding has become more visible in fast breakout entries",
+    "harvest behavior appears more common around liquidation-rich sessions"
+  ]
+}

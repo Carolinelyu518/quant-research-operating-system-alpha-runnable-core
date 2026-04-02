@@ -1,0 +1,30 @@
+{
+  "market_structure_packet_id": "market-structure-001",
+  "created_at": "2026-03-30T00:00:00Z",
+  "market": "crypto",
+  "venues": [
+    "binance",
+    "bybit",
+    "okx"
+  ],
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "liquidity_state": "fragmented_but_active",
+  "funding_state": {
+    "btc": "moderately_positive",
+    "eth": "flat",
+    "alts": "crowded_long"
+  },
+  "open_interest_state": "elevated",
+  "basis_state": "positive_but_not_extreme",
+  "liquidation_pressure_state": "short_squeeze_risk_rising",
+  "fragmentation_notes": [
+    "alt liquidity differs materially across venues"
+  ],
+  "execution_friction_notes": [
+    "weekend depth decay remains meaningful in mid-tier alts"
+  ]
+}

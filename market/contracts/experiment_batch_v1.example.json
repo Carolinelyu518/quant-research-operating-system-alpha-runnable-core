@@ -1,0 +1,105 @@
+{
+  "experiment_batch_id": "exp-batch-crypto-liquidity-vacuum-001",
+  "alpha_id": "alpha-crypto-liquidity-vacuum-001",
+  "thesis_id": "thesis-liquidity-vacuum-reversal",
+  "campaign_id": "campaign-liquidity-vacuum-q2",
+  "status": "ready_for_cloud_compute",
+  "runtime_profile": {
+    "target_runtime": "cloud_gpu",
+    "preferred_executor": "colab",
+    "runtime_class": "research_inner_loop_heavy_compute"
+  },
+  "context": {
+    "market": "crypto",
+    "market_scope": [
+      "BTC-PERP",
+      "ETH-PERP"
+    ],
+    "target_regime": [
+      "high_volatility",
+      "liquidation_rich"
+    ],
+    "ecology_priority": "high"
+  },
+  "search_definition": {
+    "candidate_family": "liquidity_vacuum_reversal_family",
+    "primitive_families": [
+      "price_transforms",
+      "volume_transforms",
+      "derivatives_structure",
+      "venue_fragmentation"
+    ],
+    "feature_search_space": [
+      "depth_gap",
+      "funding_zscore",
+      "oi_acceleration",
+      "venue_spread",
+      "impact_recovery_ratio"
+    ],
+    "label_search_space": [
+      "forward_30m_excess_return_after_impact",
+      "forward_2h_excess_return_after_impact",
+      "forward_1d_excess_return_after_impact"
+    ],
+    "model_family_space": [
+      "linear_ranker",
+      "tree_boosting",
+      "temporal_boosting"
+    ],
+    "portfolio_template": "rank_and_gate_by_regime"
+  },
+  "state_modeling": {
+    "enabled": true,
+    "target_states": [
+      "crowding_state",
+      "harvest_state",
+      "safe_execution_state"
+    ],
+    "state_feature_families": [
+      "derivatives_structure",
+      "venue_fragmentation",
+      "ecology_state_features"
+    ],
+    "gating_intent": "avoid_joining_crowded_machine_dog_flow_and_prefer_post_harvest_or_safe_zones"
+  },
+  "data_window": {
+    "train_start": "2024-01-01",
+    "train_end": "2025-06-30",
+    "validation_end": "2025-10-31",
+    "test_end": "2026-02-28",
+    "bar_frequency": "1h"
+  },
+  "constraints": {
+    "turnover_expectation": "high_but_bounded",
+    "cost_assumptions": {
+      "fees_bps": 6,
+      "slippage_model": "depth_aware"
+    },
+    "liquidity_assumptions": {
+      "min_depth_usd": 500000,
+      "avoid_thin_hours": true
+    },
+    "skeptic_constraints": [
+      "reject if alpha disappears after realistic slippage",
+      "reject if signal only appears in one venue snapshot style"
+    ],
+    "rejection_triggers": [
+      "turnover_exceeds_depth_budget",
+      "oos_signal_sign_flips",
+      "paper_live_divergence_is_structural"
+    ]
+  },
+  "qualification_targets": {
+    "required_metrics": [
+      "net_information_ratio",
+      "turnover",
+      "max_drawdown",
+      "oos_stability",
+      "cost_adjusted_alpha",
+      "state_gating_value",
+      "post_harvest_recovery_edge",
+      "crowding_avoidance_value"
+    ],
+    "verdict_policy": "falsification_first"
+  }
+}

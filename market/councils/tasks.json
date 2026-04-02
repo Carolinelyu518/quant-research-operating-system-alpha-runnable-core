@@ -1,0 +1,60 @@
+{
+  "thesis_formation_council": {
+    "phases": [
+      "plan-ceo-review",
+      "plan-eng-review",
+      "review"
+    ],
+    "inputs": [
+      "market_ecology_packet",
+      "market_structure_packet",
+      "macro_event_packet",
+      "technology_review_packet",
+      "internal_failure_packet",
+      "council_memory_packet",
+      "current_thesis_inventory",
+      "rulebook"
+    ],
+    "required_outputs": [
+      "alpha_thesis",
+      "thesis_portfolio",
+      "origination_campaign",
+      "candidate_model_hypothesis",
+      "skeptic_constraint_packet",
+      "research_priority_packet"
+    ]
+  },
+  "technology_evaluator": {
+    "phases": [
+      "review",
+      "retro"
+    ],
+    "inputs": [
+      "github_links",
+      "paper_links",
+      "system_context",
+      "rulebook"
+    ],
+    "required_outputs": [
+      "technology_review_packet",
+      "system_change_recommendation"
+    ]
+  },
+  "weekly_agent_council": {
+    "phases": [
+      "review",
+      "retro"
+    ],
+    "inputs": [
+      "market_radar_packets",
+      "technology_review_packets",
+      "active_thesis_packets",
+      "qualification_summary_packets",
+      "asset_health_packets"
+    ],
+    "required_outputs": [
+      "weekly_agent_council_packet",
+      "system_change_recommendation"
+    ]
+  }
+}

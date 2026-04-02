@@ -1,0 +1,20 @@
+{
+  "macro_event_packet_id": "macro-event-001",
+  "created_at": "2026-03-30T00:00:00Z",
+  "macro_regime": "high_volatility_policy_sensitive",
+  "policy_events": [
+    "major central bank guidance due this week"
+  ],
+  "cross_asset_linkage_notes": [
+    "crypto beta to Nasdaq increased over the last two weeks",
+    "gold strength may signal risk hedge demand"
+  ],
+  "risk_context": "mixed_risk_sentiment",
+  "scheduled_events": [
+    "US macro release",
+    "ETF-related regulatory hearing"
+  ],
+  "stress_signals": [
+    "intermittent cross-asset volatility spikes"
+  ]
+}

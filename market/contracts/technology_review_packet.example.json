@@ -1,0 +1,21 @@
+{
+  "technology_review_packet_id": "tech-review-2026-03-30-001",
+  "created_at": "2026-03-30T00:00:00Z",
+  "source_type": "github_repository",
+  "source_ref": "https://github.com/microsoft/RD-Agent",
+  "title": "RD-Agent factor-model co-optimization loop",
+  "classified_targets": [
+    "Refinement",
+    "Allocation"
+  ],
+  "assessment": {
+    "relevance_score": 0.84,
+    "integration_risk": "medium",
+    "expected_value": "high",
+    "notes": [
+      "Strong refinement loop ideas",
+      "Heavy agent shell should not be adopted directly"
+    ]
+  },
+  "recommended_action": "pilot"
+}

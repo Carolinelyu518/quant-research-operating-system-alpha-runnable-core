@@ -1,0 +1,49 @@
+{
+  "qualification_packet_id": "qual-packet-crypto-liquidity-vacuum-001",
+  "alpha_id": "alpha-crypto-liquidity-vacuum-001",
+  "experiment_batch_id": "exp-batch-crypto-liquidity-vacuum-001",
+  "status": "ready_for_verdict",
+  "evidence_summary": {
+    "offline_research": {
+      "net_information_ratio": 0.92,
+      "turnover": 1.45,
+      "max_drawdown": 0.11
+    },
+    "out_of_sample": {
+      "oos_information_ratio": 0.61,
+      "sign_consistency": true
+    },
+    "portfolio_level": {
+      "book_overlap_estimate": 0.18,
+      "marginal_diversification_score": 0.74
+    },
+    "execution": {
+      "cost_adjusted_alpha": true,
+      "slippage_stress_survives": true
+    },
+    "paper_live": {
+      "available": false,
+      "notes": []
+    }
+  },
+  "falsification_results": {
+    "failed_hard_checks": [],
+    "soft_failures": [
+      "performance weakens during thin-liquidity weekend windows"
+    ],
+    "remaining_watchpoints": [
+      "monitor venue-specific degradation",
+      "monitor crowding drift after deployment"
+    ]
+  },
+  "verdict_recommendation": {
+    "action": "promote_to_qualification_verdict",
+    "reason": "Candidate survives core falsification checks and remains economically plausible after cost-aware testing.",
+    "next_action": "emit qualification_verdict and hold for controlled assetization review"
+  },
+  "reproducibility": {
+    "replayable": true,
+    "criteria_version": "qualification-rules-v1",
+    "artifacts_complete": true
+  }
+}
